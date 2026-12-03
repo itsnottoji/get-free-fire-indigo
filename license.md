@@ -205,7 +205,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Free Fire · Updated 2026-12-02 · Shared under the MIT License*
+*Free Fire · Updated 2026-12-03 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-02*
+*Last updated: 2026-12-03*
